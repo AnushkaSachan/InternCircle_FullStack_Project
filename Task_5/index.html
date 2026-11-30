@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="quiz-container">
+
+        <h1>🧠 Interactive Quiz</h1>
+        <p class="subtitle">Test your knowledge!</p>
+
+        <div class="quiz-header">
+            <p id="questionNumber">Question 1 of 5</p>
+            <p id="score">Score: 0</p>
+        </div>
+
+        <div class="progress-bar">
+            <div id="progress"></div>
+        </div>
+
+        <h2 id="question">Question will appear here</h2>
+
+        <div id="answerButtons" class="answer-buttons">
+        </div>
+
+        <p id="feedback"></p>
+
+        <button id="nextBtn">Next Question</button>
+
+        <div id="result" class="result">
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
